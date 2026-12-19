@@ -1,6 +1,6 @@
 # Hi, I'm Dev Gami
 
-Full-stack apps, event-driven backends and applied AI. Every interface is designed around what the project does, and each project has its own repository and README with setup steps, the design decisions behind it, and what was and wasn't tested.
+Full-stack apps, event-driven backends, applied AI and security. Every interface is designed around what the project does, and each project has its own repository and README with setup steps, the design decisions behind it, and what was and wasn't tested.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -105,6 +105,12 @@ A link shortener that prints your short link on embossed tape. It has custom nam
 | [NexRAG](https://github.com/DevGami/nexrag) | Question answering over your own documents, with sources | FastAPI, FAISS, BM25, Groq, React | |
 | [CrossDoc](https://github.com/DevGami/crossdoc) | Finds conflicting facts across news reports. With [@prashampatel1234](https://github.com/prashampatel1234). | spaCy, Transformers, Streamlit | |
 | [Heart-XAI](https://github.com/DevGami/heart-xai) | Heart disease risk prediction with explanations and strict checks against data leakage. With [@mjha616](https://github.com/mjha616). | scikit-learn, XGBoost, SHAP, LIME | [Open](https://heart-xai.streamlit.app) |
+
+### Security
+
+| Project | What it does | Built with |
+|---|---|---|
+| [CryptoVault](https://github.com/DevGami/cryptovault) | File encryption that refuses any tampered byte, plus a lab that breaks classical ciphers live. With [@prashampatel1234](https://github.com/prashampatel1234) and [@mjha616](https://github.com/mjha616). | Python, Argon2id, AES-256-GCM, X25519, Tkinter, Streamlit |
 
 ### Hackathon
 
