@@ -108,9 +108,9 @@ A link shortener that prints your short link on embossed tape. It has custom nam
 
 ### Security
 
-| Project | What it does | Built with |
-|---|---|---|
-| [CryptoVault](https://github.com/DevGami/cryptovault) | File encryption that refuses any tampered byte, plus a lab that breaks classical ciphers live. With [@prashampatel1234](https://github.com/prashampatel1234) and [@mjha616](https://github.com/mjha616). | Python, Argon2id, AES-256-GCM, X25519, Tkinter, Streamlit |
+| Project | What it does | Built with | Live |
+|---|---|---|---|
+| [CryptoVault](https://github.com/DevGami/cryptovault) | File encryption that refuses any tampered byte, plus a lab that breaks classical ciphers live. With [@prashampatel1234](https://github.com/prashampatel1234) and [@mjha616](https://github.com/mjha616). | Python, Argon2id, AES-256-GCM, X25519, Tkinter, Streamlit | [Open](https://cryptovault-lab.streamlit.app) |
 
 ### Hackathon
 
